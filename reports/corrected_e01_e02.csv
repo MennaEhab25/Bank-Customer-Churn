@@ -1,0 +1,6 @@
+experiment,setting,metric,value,evaluation_rows,note
+E01,drop,R2,0.2419,1319,Same complete test rows for every strategy; imputation also covers incomplete rows in deployment.
+E01,median,R2,0.2425,1319,Same complete test rows for every strategy; imputation also covers incomplete rows in deployment.
+E01,mean,R2,0.2425,1319,Same complete test rows for every strategy; imputation also covers incomplete rows in deployment.
+E02,keep,R2,0.2495,2000,IQR bounds learned from training data only.
+E02,clip,R2,0.2496,2000,IQR bounds learned from training data only.

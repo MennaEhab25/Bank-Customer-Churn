@@ -1,0 +1,37 @@
+{
+  "selection_method": "5-fold out-of-fold probabilities on the 8,000-row training split",
+  "chosen_threshold": 0.45,
+  "validation_at_chosen": {
+    "threshold": 0.45,
+    "precision": 0.5498,
+    "recall": 0.6331,
+    "f1": 0.5885,
+    "accuracy": 0.8196,
+    "tn": 5525,
+    "fp": 845,
+    "fn": 598,
+    "tp": 1032
+  },
+  "test_at_chosen": {
+    "threshold": 0.45,
+    "precision": 0.5565,
+    "recall": 0.6413,
+    "f1": 0.5959,
+    "accuracy": 0.823,
+    "tn": 1385,
+    "fp": 208,
+    "fn": 146,
+    "tp": 261
+  },
+  "test_at_default_0_50": {
+    "threshold": 0.5,
+    "precision": 0.7635,
+    "recall": 0.4521,
+    "f1": 0.5679,
+    "accuracy": 0.86,
+    "tn": 1536,
+    "fp": 57,
+    "fn": 223,
+    "tp": 184
+  }
+}

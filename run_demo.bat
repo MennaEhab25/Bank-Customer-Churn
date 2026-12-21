@@ -1,0 +1,6 @@
+@echo off
+cd /d "%~dp0"
+echo Starting FastAPI on http://127.0.0.1:8000/docs ...
+start "Churn FastAPI" cmd /k "cd /d "%~dp0src" && python -m uvicorn api:app --reload --port 8000"
+echo Starting Streamlit on http://localhost:8501 ...
+python -m streamlit run app/app.py

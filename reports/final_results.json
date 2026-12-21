@@ -1,0 +1,61 @@
+{
+  "regression": {
+    "linear": {
+      "MAE": 46759.23,
+      "MSE": 2957677200.41,
+      "RMSE": 54384.53,
+      "R2": 0.2495,
+      "CV_R2_mean": 0.2484
+    },
+    "tree": {
+      "MAE": 41291.34,
+      "MSE": 2666721782.76,
+      "RMSE": 51640.31,
+      "R2": 0.3233,
+      "CV_R2_mean": 0.3076
+    },
+    "adaboost": {
+      "MAE": 42459.69,
+      "MSE": 2662140341.89,
+      "RMSE": 51595.93,
+      "R2": 0.3245,
+      "CV_R2_mean": 0.3174
+    }
+  },
+  "classification": {
+    "logistic": {
+      "Accuracy": 0.725,
+      "Precision": 0.4022,
+      "Recall": 0.7224,
+      "F1": 0.5167,
+      "Specificity": 0.7257,
+      "ROC_AUC": 0.7906,
+      "CV_F1_mean": 0.5031
+    },
+    "tree": {
+      "Accuracy": 0.8345,
+      "Precision": 0.6242,
+      "Recall": 0.4693,
+      "F1": 0.5358,
+      "Specificity": 0.9278,
+      "ROC_AUC": 0.7946,
+      "CV_F1_mean": 0.5466
+    },
+    "adaboost": {
+      "Accuracy": 0.86,
+      "Precision": 0.7635,
+      "Recall": 0.4521,
+      "F1": 0.5679,
+      "Specificity": 0.9642,
+      "ROC_AUC": 0.8481,
+      "CV_F1_mean": 0.5562
+    }
+  },
+  "clustering": {
+    "best_k": 3,
+    "silhouette_train": 0.133,
+    "silhouette_test": 0.1316
+  },
+  "test_rows": 2000,
+  "train_rows": 8000
+}

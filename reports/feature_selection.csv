@@ -1,0 +1,9 @@
+task,method,k,metric,mean,std
+classification,Mutual information,5,CV F1,0.5224,0.0592
+classification,Mutual information,8,CV F1,0.5528,0.0207
+classification,Mutual information,10,CV F1,0.5524,0.0264
+classification,Mutual information,all,CV F1,0.5562,0.0219
+regression,F-regression,5,CV R2,0.2495,0.0166
+regression,F-regression,8,CV R2,0.248,0.0164
+regression,F-regression,10,CV R2,0.2482,0.0161
+regression,F-regression,all,CV R2,0.2484,0.0163

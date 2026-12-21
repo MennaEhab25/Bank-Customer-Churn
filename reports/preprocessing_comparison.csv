@@ -1,0 +1,14 @@
+comparison,setting,model,metric,value
+encoding,one_hot,Logistic Regression,CV F1,0.5031
+encoding,one_hot,Decision Tree,CV F1,0.5466
+encoding,ordinal,Logistic Regression,CV F1,0.4916
+encoding,ordinal,Decision Tree,CV F1,0.5221
+outliers,keep,Linear Regression,CV R2,0.2484
+outliers,iqr_clip,Linear Regression,CV R2,0.2485
+outliers,zscore_clip,Linear Regression,CV R2,0.2484
+scaling,none,Logistic Regression,CV F1,0.4897
+scaling,standard,Logistic Regression,CV F1,0.5031
+scaling,minmax,Logistic Regression,CV F1,0.5017
+scaling,none,K-Means++ (k=3),Silhouette (train),0.5878
+scaling,standard,K-Means++ (k=3),Silhouette (train),0.133
+scaling,minmax,K-Means++ (k=3),Silhouette (train),0.245

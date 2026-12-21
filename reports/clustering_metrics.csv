@@ -1,0 +1,6 @@
+method,sample,silhouette,davies_bouldin,calinski_harabasz,convergence_n_iter,inertia
+K-Means++,train (8000),0.133,2.2963,1072.0,16,51230.7
+K-Means++,comparison sample (2000),0.1305,2.3043,266.4,15,12902.9
+Hierarchical (ward),comparison sample (2000),0.1217,2.4155,240.3,,
+Hierarchical (average),comparison sample (2000),0.1235,1.9688,100.1,,
+Hierarchical (complete),comparison sample (2000),0.0826,2.7074,95.7,,

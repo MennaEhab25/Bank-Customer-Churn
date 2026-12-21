@@ -1,0 +1,8 @@
+task,model,training_time_seconds,inference_ms_per_1000_rows,saved_model_size_kb,convergence
+Regression,Linear Regression,0.0367,6.318,4.6,closed-form/coefficient norm=50151.3034
+Regression,Decision Tree (tuned),0.1172,6.602,10.6,depth=5; leaves=26
+Regression,AdaBoost,0.4414,11.659,56.5,25 estimators; final estimator error=0.3003
+Classification,Logistic Regression,0.0874,11.657,4.9,n_iter_=[10]
+Classification,Decision Tree (tuned),0.1962,6.45,63.3,depth=10; leaves=264
+Classification,AdaBoost,0.4293,15.254,53.2,50 estimators; final estimator error=0.4760
+Clustering,K-Means++ (k=3),0.1429,21.12,35.9,n_iter_=[16]
